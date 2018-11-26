@@ -14,11 +14,11 @@ them make a pull request to the develop branch, but before make pull to have the
 **-Show list of courses in home.******
 **-Consume an video from any location and delivery to the client.******
 **-Create Subscription module.******
-**-Create user admin panel with this views for the client:******
-  ***Home (show all courses).******
-  ***My courses:******
-    **+Course:******
-      **->chapters.******
-      **->test.******
-      **->materials.******
+**-Create user admin panel with this views for the client:**
+  ***Home (show all courses).**
+  ***My courses:**
+    **+Course:**
+      **->chapters.**
+      **->test.**
+      **->materials.**
   ***My profile.**
