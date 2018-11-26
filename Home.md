@@ -8,3 +8,17 @@ About handling git:
   **feature/your-feature**
 
 them make a pull request to the develop branch, but before make pull to have the last changes, we never make pull request from a feature to master, if you want more information you can read about gitflow.
+
+**Topics what we need to do:**
+
+**-Show list of courses in home.**
+**-Consume an video from any location and delivery to the client.**
+**-Create Subscription module.**
+**-Create user admin panel with this views for the client:**
+  ***Home (show all courses).**
+  ***My courses:**
+    **+Course:**
+      **-chapters.**
+      **-test.**
+      **-materials.**
+  ***My profile.**
