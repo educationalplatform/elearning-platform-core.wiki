@@ -19,7 +19,7 @@ them make a pull request to the develop branch with just one commit in the pull 
 --- Teacher view ---
 **-Upload multimedia files to server.**
 **-Quiz maker teacher view.**
-  ***CRUD Course quiz.**
+   ***CRUD Course quiz.**
 
 --- User view ---
 **-Video playback module (we need read and delivery videos from any location).**
