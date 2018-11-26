@@ -25,6 +25,9 @@ them make a pull request to the develop branch, but before make pull to have the
 **-Video playback module (we need read and delivery videos from any location).**
 **-Create user admin panel with this views for the client:**
   ***Home (show all courses in platform and news).**
+   **+Course:**
+     **->Course detail.**
+     **->Course comments.**
   ***User courses:**
     **+Course:**
       **->chapters.**
