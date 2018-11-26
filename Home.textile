@@ -27,7 +27,7 @@ them make a pull request to the develop branch, but before make pull to have the
   ***Home (show all courses in platform and news).**
    **+Course:**
      **->Course detail.**
-     **->Course comments.**
+     **->Course comments and stars.**
   ***User courses:**
     **+Course:**
       **->chapters.**
