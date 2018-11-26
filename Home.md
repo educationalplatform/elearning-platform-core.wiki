@@ -18,7 +18,7 @@ them make a pull request to the develop branch, but before make pull to have the
   ***Home (show all courses).**
   ***My courses:**
     **+Course:**
-      **-chapters.**
-      **-test.**
-      **-materials.**
+      **->chapters.**
+      **->test.**
+      **->materials.**
   ***My profile.**
