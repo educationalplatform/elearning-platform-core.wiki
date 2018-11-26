@@ -11,14 +11,23 @@ them make a pull request to the develop branch, but before make pull to have the
 
 **Topics what we need to do:**
 
-**-Show list of courses in home.**
-**-Consume an video from any location and delivery to the client.**
-**-Create Subscription module.**
+--- General view ---
+**-Show list of courses in home (like carousel).**
+**-Show video demos to the public like demos.**
+**-Subscription module.**
+
+--- Teacher view ---
+**-Upload multimedia files to server.**
+**-Quiz maker teacher view.**
+  ***CRUD Course quiz.**
+
+--- User view ---
+**-Video playback module (we need read and delivery videos from any location).**
 **-Create user admin panel with this views for the client:**
-  ***Home (show all courses).**
-  ***My courses:**
+  ***Home (show all courses in platform and news).**
+  ***User courses:**
     **+Course:**
       **->chapters.**
-      **->test.**
+      **->quiz.**
       **->materials.**
-  ***My profile.**
+  ***User profile.**
