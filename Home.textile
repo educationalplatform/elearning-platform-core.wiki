@@ -7,7 +7,7 @@ About handling git:
 **We work with gitflow, you can do any change you want with a feature from the last on develop, just like this:**
   **feature/your-feature**
 
-them make a pull request to the develop branch, but before make pull to have the last changes, we never make pull request from a feature to master, if you want more information you can read about gitflow.
+them make a pull request to the develop branch with just one commit in the pull request, but before make pull to have the last changes, we never make pull request from a feature to master, if you want more information you can read about gitflow.
 
 **Topics what we need to do:**
 
